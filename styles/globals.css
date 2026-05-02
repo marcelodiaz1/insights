@@ -1,0 +1,12 @@
+/* styles/globals.css */
+@import "tailwindcss";
+
+/* Keep your custom 2026 dark mode styles below */
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #050505;
+  color: white;
+}
